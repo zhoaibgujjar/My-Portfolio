@@ -1,0 +1,20 @@
+import React from 'react';
+import Hero from '../components/Hero';
+import About from '../components/About';
+import Skills from '../components/Skills';
+import Projects from '../components/Projects';
+import Services from '../components/Services';
+import Contact from '../components/Contact';
+
+export default function Home({ onNavigate }) {
+  return (
+    <>
+      <Hero onNavigate={onNavigate} />
+      <About />
+      <Skills />
+      <Projects onNavigate={onNavigate} />
+      <Services />
+      <Contact />
+    </>
+  );
+}

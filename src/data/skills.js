@@ -1,0 +1,93 @@
+export const SKILL_CATEGORIES = [
+  {
+    id: 'core-frontend',
+    title: 'Core Frontend & Markup',
+    description: 'Semantic structure, modern stylesheets, and responsive layout architecture.',
+  },
+  {
+    id: 'ui-engineering',
+    title: 'React & Interface Styling',
+    description: 'Component-driven interfaces, interactive state, and utility-first styling.',
+  },
+  {
+    id: 'workflow-craft',
+    title: 'Version Control & Adaptability',
+    description: 'Clean source history, collaborative workflows, and screen-agnostic usability.',
+  },
+];
+
+// Update `level` (editable placeholder, 0-100) and `levelLabel` as your proficiency grows.
+export const SKILLS_DATA = [
+  {
+    id: 'html5',
+    name: 'HTML5',
+    category: 'core-frontend',
+    iconName: 'Code2',
+    level: 85,
+    levelLabel: 'Editable Level',
+    summary: 'Accessible landmarks, forms, and clean semantic document structure.',
+  },
+  {
+    id: 'css3',
+    name: 'CSS3',
+    category: 'core-frontend',
+    iconName: 'Layers',
+    level: 80,
+    levelLabel: 'Editable Level',
+    summary: 'Grid, Flexbox, custom properties, fluid spacing, and subtle transitions.',
+  },
+  {
+    id: 'javascript',
+    name: 'JavaScript',
+    category: 'core-frontend',
+    iconName: 'Braces',
+    level: 78,
+    levelLabel: 'Editable Level',
+    summary: 'Modern ES modules, DOM interaction, filtering logic, and state handling.',
+  },
+  {
+    id: 'react',
+    name: 'React.js',
+    category: 'ui-engineering',
+    iconName: 'Atom',
+    level: 76,
+    levelLabel: 'Editable Level',
+    summary: 'Functional components, hooks, reusable UI blocks, and client state.',
+  },
+  {
+    id: 'tailwind',
+    name: 'Tailwind CSS',
+    category: 'ui-engineering',
+    iconName: 'Palette',
+    level: 82,
+    levelLabel: 'Editable Level',
+    summary: 'Consistent design tokens, rapid responsive layouts, and clean styling.',
+  },
+  {
+    id: 'git',
+    name: 'Git',
+    category: 'workflow-craft',
+    iconName: 'GitBranch',
+    level: 74,
+    levelLabel: 'Editable Level',
+    summary: 'Branching, commits, diff review, and safe iterative feature work.',
+  },
+  {
+    id: 'github',
+    name: 'GitHub',
+    category: 'workflow-craft',
+    iconName: 'FolderGit2',
+    level: 75,
+    levelLabel: 'Editable Level',
+    summary: 'Repository organization, README documentation, and project tracking.',
+  },
+  {
+    id: 'responsive-design',
+    name: 'Responsive Web Design',
+    category: 'workflow-craft',
+    iconName: 'Smartphone',
+    level: 84,
+    levelLabel: 'Editable Level',
+    summary: 'Mobile-first breakpoints, readable typography, and balanced viewports.',
+  },
+];
